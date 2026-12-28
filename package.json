@@ -1,0 +1,20 @@
+{
+  "name": "count-once",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reconcile a project and a single wallet from the same synthetic transfer history. Replay the cited Knolo rules locally.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "replay": "node replay.mjs"
+  },
+  "devDependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  }
+}
